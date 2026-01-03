@@ -2,55 +2,86 @@
 // @ts-ignore
 import { Icon } from "astro-icon/components";
 
-const features = [
+const problems = [
   {
-    title: "Bring Your Own Framework",
+    title: "Costos",
     description:
-      "Build your site using React, Svelte, Vue, Preact, web components, or just plain ol' HTML + JavaScript.",
-    icon: "bx:bxs-briefcase",
-  },
-  {
-    title: "100% Static HTML, No JS",
-    description:
-      "Astro renders your entire page to static HTML, removing all JavaScript from your final build by default.",
-    icon: "bx:bxs-window-alt",
-  },
-  {
-    title: "On-Demand Components",
-    description:
-      "Need some JS? Astro can automatically hydrate interactive components when they become visible on the page.  ",
-    icon: "bx:bxs-data",
-  },
-  {
-    title: "Broad Integration",
-    description:
-      "Astro supports TypeScript, Scoped CSS, CSS Modules, Sass, Tailwind, Markdown, MDX, and any other npm packages.",
+      "Costos excesivos desde las primeras etapas",
     icon: "bx:bxs-bot",
   },
   {
-    title: "SEO Enabled",
+    title: "Decisiones técnicas",
     description:
-      "Automatic sitemaps, RSS feeds, pagination and collections take the pain out of SEO and syndication. It just works!",
+      "Decisiones técnicas sin foco en el valor del producto",
     icon: "bx:bxs-file-find",
   },
   {
-    title: "Community",
+    title: "UX/UI",
     description:
-      "Astro is an open source project powered by hundreds of contributors making thousands of individual contributions.",
+      "Experiencias de usuario pobres que afectan la adopción",
     icon: "bx:bxs-user",
+  },
+];
+
+const features = [
+  {
+    title: "Foco en el valor del producto",
+    description:
+      "Construimos primero lo esencial: lo que realmente genera impacto en tu negocio y en tus usuarios.",
+    icon: "bx:bxs-briefcase",
+  },
+  {
+    title: "Experiencia de usuario como prioridad",
+    description:
+      "Un producto usable y claro tiene más probabilidades de éxito que uno complejo y mal diseñado.",
+    icon: "bx:bxs-window-alt",
+  },
+  {
+    title: "Escalabilidad sin sobrecostos",
+    description:
+      "Las decisiones técnicas se toman pensando en crecer, pero sin gastar de más desde el inicio.",
+    icon: "bx:bxs-data",
   },
 ];
 ---
 
-<div class="mt-16 md:mt-0">
+<!-- <div class="mt-16 md:mt-0">
   <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">
-    Everything you need to start a website
+    ¿Por qué tantos proyectos digitales fallan?
   </h2>
   <p class="text-lg mt-4 text-slate-600">
-    Astro comes batteries included. It takes the best parts of state-of-the-art
-    tools and adds its own innovations.
+    Muchos productos digitales nunca llegan a producción, o lo hacen tarde y con una mala experiencia para el usuario.
+    Las causas suelen repetirse:
   </p>
 </div>
+
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 mt-16 gap-16">
+  {
+    problems.map((item) => (
+      <div class="flex gap-4 items-start">
+        <div class="mt-1 bg-black rounded-full  p-2 w-8 h-8 shrink-0">
+          <Icon class="text-white" name={item.icon} />
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg">{item.title}</h3>{" "}
+          <p class="text-slate-500 mt-2 leading-relaxed">{item.description}</p>
+        </div>
+      </div>
+    ))
+  }
+</div> -->
+
+
+<div class="mt-16 md:mt-0">
+  <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">
+    Un enfoque simple, enfocado en lo que realmente importa
+  </h2>
+  <p class="text-lg mt-4 text-slate-600">
+   Por esa razón, nuestros servicios son desarrollados bajo tres pilares fundamentales:
+  </p>
+</div>
+
 
 <div class="grid sm:grid-cols-2 md:grid-cols-3 mt-16 gap-16">
   {
